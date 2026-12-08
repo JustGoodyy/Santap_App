@@ -1,0 +1,26 @@
+name: katering_app
+description: Santap - aplikasi pemesanan dan operasional katering
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.8.0
+  flutter_riverpod: ^2.5.1
+  google_fonts: ^6.2.1
+  intl: any
+  http: ^1.6.0
+  url_launcher: ^6.3.0
+  uuid: ^4.6.0
+  shared_preferences: ^2.3.0
+  image_picker: ^1.1.2
+  pdf: ^3.11.0
+  share_plus: ^10.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true

@@ -1,0 +1,32 @@
+[functions.admin-users]
+verify_jwt = false
+
+[functions.shop-staff]
+verify_jwt = false
+
+[functions.buyer-email]
+# The handler validates the bearer token with Supabase Auth.
+verify_jwt = false
+
+[functions.wa-order-draft]
+# The function verifies the bearer token and the active shop's admin role.
+verify_jwt = false
+
+[auth]
+additional_redirect_urls = ["id.santap.app://login-callback", "http://127.0.0.1:43827/oauth/callback", "http://localhost:7357/", "https://santap-hosting.vercel.app/"]
+
+[auth.email.template.magic_link]
+subject = "Kode verifikasi Santap"
+content_path = "./supabase/templates/magic_link.html"
+
+[functions.wa-proof]
+verify_jwt = false
+
+[functions.wa-inbound]
+verify_jwt = false
+
+[functions.send-wa]
+verify_jwt = false
+
+[functions.wa-connect]
+verify_jwt = false
